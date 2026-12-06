@@ -1,0 +1,25 @@
+@model List<Product>
+
+@section Footer {
+    <div>
+        Index Footer
+    </div>
+}
+
+<div class="row">
+    <div class="col-md-3">
+        @await Component.InvokeAsync("CategoriesMenu")
+    </div>
+    <div class="col-md-9">
+        @foreach (Product product in Model)
+        {
+            <partial name="_ProductCard" model="@product" />
+        }
+    </div>
+</div>
+
+@section Top {
+    <div>
+        Header Index
+    </div>
+}

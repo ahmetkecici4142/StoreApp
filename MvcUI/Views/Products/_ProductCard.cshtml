@@ -1,0 +1,9 @@
+@model Product
+
+
+
+<div>
+    <h2>@Model.Name</h2>
+    <p>@Model.Price</p>
+    <a asp-action="Get" asp-route-id="@Model.Id">Details</a>
+</div>

@@ -1,0 +1,16 @@
+{
+  "name": "mvcui",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "font-awesome": "^4.7.0",
+    "jquery": "^4.1.0"
+  }
+}

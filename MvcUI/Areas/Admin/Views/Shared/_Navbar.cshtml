@@ -1,0 +1,29 @@
+<nav class="navbar navbar-dark bg-dark  navbar-expand-lg bg-body-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Admin Panel</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse d-flex justify-content-between" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+               
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Dashboard" asp-action="Index">DashBoard</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Category" asp-action="Index">Category</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" asp-controller="Product" asp-action="Index">Products
+                        (@await Component.InvokeAsync("ProductSummary"))</a>
+                    </li>
+                </ul>
+             
+                <div class="navbar-nav">
+                    <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Web</a>
+                </div>
+            
+            </div>
+        </div>
+    </nav>

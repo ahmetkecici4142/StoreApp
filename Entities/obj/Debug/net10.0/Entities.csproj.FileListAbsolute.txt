@@ -1,0 +1,11 @@
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/bin/Debug/net10.0/Entities.deps.json
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/bin/Debug/net10.0/Entities.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/bin/Debug/net10.0/Entities.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.GeneratedMSBuildEditorConfig.editorconfig
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.AssemblyInfoInputs.cache
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.AssemblyInfo.cs
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.csproj.CoreCompileInputs.cache
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/refint/Entities.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/Entities.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Entities/obj/Debug/net10.0/ref/Entities.dll

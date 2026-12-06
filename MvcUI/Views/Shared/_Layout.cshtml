@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/lib/font-awesome/css/font-awesome.min.css" />
+
+</head>
+
+
+
+<body>
+    <header> StoreApp
+        <partial name="_Navbar" />
+        @RenderSection("Top", false)
+    </header>
+    <main role="main">
+        <div class="container">
+
+            @RenderBody()
+        </div>
+    </main>
+
+    <footer>Footer
+
+        @RenderSection("Footer", false)
+    </footer>
+    @await RenderSectionAsync("Scripts", false)
+    <script src="~lib/jquery/dist/jquery.min.js"></script>
+    <script src="~lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Services.deps.json
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Services.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Services.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Data.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Entities.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Data.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/bin/Debug/net10.0/Entities.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.csproj.AssemblyReference.cache
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.GeneratedMSBuildEditorConfig.editorconfig
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.AssemblyInfoInputs.cache
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.AssemblyInfo.cs
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.csproj.CoreCompileInputs.cache
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.csproj.Up2Date
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/refint/Services.dll
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/Services.pdb
+/home/ahnet/software_projects/btk_asp_net_core_mvc_education/intro/storeapp/Services/obj/Debug/net10.0/ref/Services.dll
